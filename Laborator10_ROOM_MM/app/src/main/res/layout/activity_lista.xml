@@ -1,0 +1,45 @@
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Lista masini"
+        android:textSize="24sp" />
+
+    <EditText
+        android:id="@+id/etCautaId"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Introdu ID-ul"
+        android:inputType="number" />
+
+    <Button
+        android:id="@+id/btnCauta"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Cauta masina" />
+
+    <Button
+        android:id="@+id/btnToate"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Afiseaza toate" />
+
+    <ListView
+        android:id="@+id/lvMasini"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+    <TextView
+        android:id="@+id/tvGol"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Nu exista masini" />
+
+</LinearLayout>
